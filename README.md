@@ -32,39 +32,14 @@ The project summary report lists these original public transport data sources:
 ```text
 AI_RouteRanker/
 ├── reports/                       # Generated EDA / profiling reports
-├── datasets/                      # Project datasets (check before pushing)
-├── DATA/                           # Additional data directory (check before pushing)
+├── datasets/                      # Project datasets
+├── DATA/                           # Additional data directory 
 ├── AI_ROUTERANKER.ipynb             # Main analysis notebook
-├── README.md                        # Project documentation
-├── SUMMARY REPORT.docx              # Summary report (push only if approved)
+├── README.md                        # Project 
+├── SUMMARY REPORT.docx              # Summary report 
 └── AI_RouteRanker – AI-Powered
     └── Public Transit Route Optimization.pdf
-                                    # Project PDF (push only if approved)
-```
-
-### Files and folders to keep out of Git
-
-The following items from the local working folder should generally **not be pushed** to the shared repository:
-
-```text
-.ipynb_checkpoints/           # Auto-generated Jupyter checkpoints
-.venv/                        # Local Python virtual environment, if present
-__pycache__/                  # Python cache files, if present
-*.pyc                         # Compiled Python cache files
-```
-
-The combined `AI_RouteRanker_Reports.html` dashboard and generated profiling reports under `reports/` should only be committed if the team wants to share these generated outputs and repository size permits it. The project PDF and `SUMMARY REPORT.docx` should be committed only if the mentor/team has approved sharing them in the repository.
-
-**Data safety:** The screenshot shows both `datasets/` and `DATA/`, but their contents are not visible. Inspect them before staging anything. Push only the datasets approved for sharing; do not upload large raw GTFS files or duplicate copies unless the team has explicitly agreed. Keep the original data safely on your laptop. Add approved files individually instead of blindly running `git add .`.
-
-### Suggested `.gitignore`
-
-```gitignore
-.ipynb_checkpoints/
-.venv/
-__pycache__/
-*.py[cod]
-.env
+                                    # Project PDF 
 ```
 
 ## 🧱 GTFS Files Used
@@ -95,7 +70,7 @@ The summary report records the following dimensions for the main datasets:
 | Calendar | 5 | 11 |
 | Agency | 9 | 10 |
 
-## 🧹 Data Loading and Validation
+##  Data Loading and Validation
 
 ### Loading mixed-type data
 
@@ -202,7 +177,7 @@ Validation included checking route names, missing short names, profile size, and
 
 **Impact:** These checks help verify the consistency of the engineered route-level dataset.
 
-## 📍 Detailed Analysis: Telangana Route 219
+## Detailed Analysis: Telangana Route 219
 
 The summary report records the following analysis for Telangana Route 219:
 
@@ -218,7 +193,7 @@ The report notes that most trips fall around 33–42 stops.
 
 **Impact:** This shows variation in stop coverage among trips associated with the same route. Stop count alone does not measure distance or travel time.
 
-## ⏰ Hourly Scheduled Stop Activity
+##  Hourly Scheduled Stop Activity
 
 The EDA report records these overall peaks:
 
@@ -243,7 +218,7 @@ The analysis describes activity rising sharply from hour 5 to hour 8 and declini
 
 The report notes that Andhra Pradesh has a much lower total event count. Time formats and feed coverage should be validated before interpreting late peaks. GTFS hours beyond 23 may represent extended service times rather than ordinary clock hours.
 
-## 🔁 Route Overlap
+##  Route Overlap
 
 Routes are compared within the same source dataset using unique stop IDs. Pune Routes **231 and 233A** were examined for shared-stop patterns.
 
@@ -255,13 +230,13 @@ The notebook identifies the ten routes with the lowest scheduled trip counts in 
 
 **Impact:** These routes can be flagged for schedule review. A low scheduled trip count does not prove low passenger demand.
 
-## 🗺️ Geographical Stop Density
+## Geographical Stop Density
 
 Latitude and longitude are used to create separate stop-density heatmaps for each dataset.
 
 **Impact:** Heatmaps show where recorded stops are geographically concentrated and may reveal clusters or areas with fewer stops. Stop density alone does not measure accessibility, passenger demand, or service quality.
 
-## 📑 Automated EDA Reports
+##  Automated EDA Reports
 
 YData Profiling reports were generated for the following principal datasets:
 
@@ -275,7 +250,7 @@ The report also records successful generation of five reports for engineered dat
 
 These reports help inspect missing values, distributions, unusual values, and possible correlations.
 
-## ⚠️ Data Limitations
+##  Data Limitations
 
 The summary report identifies several limits that matter when interpreting the findings:
 
