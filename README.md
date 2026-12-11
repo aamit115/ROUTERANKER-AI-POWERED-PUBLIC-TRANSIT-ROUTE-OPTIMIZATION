@@ -275,7 +275,7 @@ The repository may also include project documentation in PDF format and addition
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/springboardmentor802-dotcom/RouteRanker-AI-Powered-Public-Transit-Route-Optimization.git
+git clone https://github.com/aamit115/ROUTERANKER-AI-POWERED-PUBLIC-TRANSIT-ROUTE-OPTIMIZATION.git
 cd RouteRanker-AI-Powered-Public-Transit-Route-Optimization
 ```
 
@@ -372,6 +372,7 @@ See the [`LICENSE`](LICENSE) file for the licensing terms of this project.
 
 <div align="center">
 
-**RouteRanker — Understand routes. Analyze patterns. Explore better transit networks.**
+**RouteRanker — Understand routes. Analyze patterns. Explore better transit networks.
+DEVELOPED BY AMIT SINGH **
 
 </div>
